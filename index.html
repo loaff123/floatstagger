@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FloatStagger · Circular knitting</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b5048'/%3E%3Cpath d='M6 9L16 23L26 9' fill='none' stroke='%23ffe5bd' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header><div class="wrap line">
+  <h1><svg viewBox="0 0 42 40" width="42" height="40" aria-hidden="true"><path stroke="currentColor" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="m4 5 7 10 7-10m6 0 7 10 7-10M4 23l7 10 7-10m6 0 7 10 7-10"/><circle cx="21" cy="19" r="5.5" fill="#df5524"/></svg>FloatStagger</h1>
+  <span class="sub" data-t="sub"></span>
+  <button id="lang" class="text"></button>
+  <div class="line exports">
+    <button id="json"><span data-icon="down"></span><span data-t="json"></span></button>
+    <button class="primary" id="svg"><span data-icon="print"></span><span data-t="svg"></span></button>
+  </div>
+</div></header>
+<main class="wrap">
+<section class="settings line" aria-labelledby="preset-label">
+  <label for="preset" id="preset-label" data-t="pattern"></label>
+  <select id="preset"></select>
+  <button id="paste"><span data-icon="paste"></span><span data-t="paste"></span></button>
+  <label for="limit" data-t="limit"></label>
+  <div class="step"><button id="minus" data-icon="minus"></button><input id="limit" type="number" min="1" max="12" inputmode="numeric"><button id="plus" data-icon="plus"></button></div>
+  <span data-t="sts" class="unit"></span>
+</section>
+<p id="error" hidden role="alert"></p>
+<div class="workspace">
+<div class="left">
+<section class="panel chart" aria-labelledby="chart-label">
+  <div class="line chart-title">
+    <h2 data-t="chart" id="chart-label"></h2><span id="size"></span>
+    <div class="line right">
+      <button id="undo" class="text" data-icon="undo"></button>
+      <button id="zoomOut" class="text" data-icon="out"></button>
+      <button id="zoomIn" class="text" data-icon="in"></button>
+    </div>
+  </div>
+  <div class="line tools">
+    <div id="mode" class="line" role="group">
+      <button data-tool="color" aria-pressed="true"><span data-icon="pen"></span><span data-t="color"></span></button>
+      <button data-tool="on" aria-pressed="false"><i class="pin"></i><span data-t="pin"></span></button>
+      <button data-tool="off" aria-pressed="false"><span data-icon="block"></span><span data-t="block"></span></button>
+    </div>
+    <span id="help"></span>
+  </div>
+  <div id="scroll"><div id="grid" role="grid" aria-describedby="keys"></div></div>
+  <div class="line legend">
+    <span><i class="swatch"></i><span data-t="a"></span></span>
+    <span><i class="swatch b"></i><span data-t="b"></span></span>
+    <span><i class="dot"></i><span data-t="catch"></span></span>
+    <span class="direction" data-t="direction"></span>
+  </div>
+</section>
+<section class="panel guide" aria-labelledby="round-label">
+  <div class="line">
+    <h2 id="round-label" data-t="guide"></h2>
+    <div class="step right">
+      <button id="prev" data-icon="left"></button><select id="round" aria-labelledby="round-label"></select><button id="next" data-icon="right"></button>
+    </div>
+  </div>
+  <p id="instructions" aria-live="polite"></p>
+  <div id="runs"></div>
+</section>
+</div>
+<aside>
+<section class="panel results" aria-labelledby="results-label">
+  <div class="line"><h2 id="results-label" data-t="results"></h2><span class="right" id="status" role="status"></span></div>
+  <p id="warning" role="alert" hidden></p>
+  <div id="numbers"></div>
+  <table id="comparison">
+    <thead><tr><th data-t="method"></th><th data-t="catches"></th><th data-t="stack"></th><th data-t="score"></th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p id="summary"></p>
+  <p id="ties"></p>
+</section>
+<section class="panel notes" aria-labelledby="notes-label">
+  <h2 data-t="notes" id="notes-label"></h2>
+  <p data-t="how"></p><p data-t="model"></p>
+  <details><summary data-t="scoring"></summary><p data-t="formula"></p></details>
+  <details><summary data-t="controls"></summary><p data-t="keys" id="keys"></p></details>
+</section>
+</aside>
+</div>
+</main>
+<footer class="wrap line"><span data-t="privacy"></span><a href="./LICENSE" download="LICENSE.txt" class="right" data-t="license"></a></footer>
+<dialog id="editor">
+  <form id="form">
+    <h2 data-t="paste"></h2>
+    <label for="rows" data-t="input"></label>
+    <textarea id="rows" spellcheck="false" required></textarea>
+    <p role="alert" id="issue" hidden></p>
+    <div class="line"><button id="cancel" type="button" data-t="cancel"></button><button class="primary right" id="apply" data-t="apply"></button></div>
+  </form>
+</dialog>
+</body>
+</html>

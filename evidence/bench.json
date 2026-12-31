@@ -1,0 +1,1194 @@
+{
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "node": "v24.22.3",
+  "platform": "linux",
+  "peakMiB": 200.45703125,
+  "cuff": {
+    "status": "exact",
+    "count": 82,
+    "score": 0,
+    "greedy": 66,
+    "balanced": 59,
+    "samples": [
+      4.733,
+      2.921,
+      6.423,
+      19.552,
+      16.196,
+      7.353,
+      9.658,
+      2.137,
+      8.053,
+      0.827,
+      0.74,
+      4.057
+    ],
+    "p95ms": 19.552
+  },
+  "stress": {
+    "status": "exact",
+    "count": 960,
+    "score": 0,
+    "greedy": 1880,
+    "balanced": 1880,
+    "samples": [
+      91.437,
+      82.43,
+      81.133,
+      58.052,
+      98.054,
+      87.811,
+      128.501,
+      77.355,
+      43.656,
+      62.135,
+      33.375,
+      130.742
+    ],
+    "p95ms": 130.742
+  },
+  "expected": "10436145368433423434169499825186724150746148175041712272662591207721183497221004690539152357550105861144872800258337882930021138824450720904326448297349394659938649689760200510025024414062500000000000000000000",
+  "seed": 74183,
+  "summary": {
+    "exact": {
+      "n": 159,
+      "beatGreedy": 107,
+      "beatBalanced": 107,
+      "beatBoth": 102
+    },
+    "limited": {
+      "n": 1,
+      "beatGreedy": 0,
+      "beatBalanced": 1,
+      "beatBoth": 0
+    },
+    "impossible": {
+      "n": 0,
+      "beatGreedy": 0,
+      "beatBalanced": 0,
+      "beatBoth": 0
+    }
+  },
+  "panel": [
+    {
+      "status": "exact",
+      "count": 34,
+      "score": 0,
+      "greedy": 15,
+      "balanced": 11
+    },
+    {
+      "status": "exact",
+      "count": 58,
+      "score": 3,
+      "greedy": 23,
+      "balanced": 29
+    },
+    {
+      "status": "exact",
+      "count": 73,
+      "score": 10,
+      "greedy": 34,
+      "balanced": 45
+    },
+    {
+      "status": "exact",
+      "count": 56,
+      "score": 2,
+      "greedy": 23,
+      "balanced": 13
+    },
+    {
+      "status": "exact",
+      "count": 40,
+      "score": 1,
+      "greedy": 7,
+      "balanced": 14
+    },
+    {
+      "status": "exact",
+      "count": 19,
+      "score": 0,
+      "greedy": 5,
+      "balanced": 3
+    },
+    {
+      "status": "exact",
+      "count": 101,
+      "score": 7,
+      "greedy": 66,
+      "balanced": 62
+    },
+    {
+      "status": "exact",
+      "count": 62,
+      "score": 1,
+      "greedy": 13,
+      "balanced": 12
+    },
+    {
+      "status": "exact",
+      "count": 23,
+      "score": 2,
+      "greedy": 10,
+      "balanced": 10
+    },
+    {
+      "status": "exact",
+      "count": 19,
+      "score": 0,
+      "greedy": 4,
+      "balanced": 1
+    },
+    {
+      "status": "exact",
+      "count": 15,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 1
+    },
+    {
+      "status": "exact",
+      "count": 17,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 8,
+      "score": 0,
+      "greedy": 1,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 4,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 11,
+      "score": 1,
+      "greedy": 1,
+      "balanced": 1
+    },
+    {
+      "status": "exact",
+      "count": 5,
+      "score": 0,
+      "greedy": 1,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 42,
+      "score": 7,
+      "greedy": 25,
+      "balanced": 25
+    },
+    {
+      "status": "exact",
+      "count": 77,
+      "score": 15,
+      "greedy": 55,
+      "balanced": 47
+    },
+    {
+      "status": "exact",
+      "count": 57,
+      "score": 0,
+      "greedy": 25,
+      "balanced": 23
+    },
+    {
+      "status": "limited",
+      "count": 160,
+      "score": 77,
+      "greedy": 77,
+      "balanced": 79
+    },
+    {
+      "status": "exact",
+      "count": 18,
+      "score": 0,
+      "greedy": 1,
+      "balanced": 3
+    },
+    {
+      "status": "exact",
+      "count": 54,
+      "score": 0,
+      "greedy": 29,
+      "balanced": 19
+    },
+    {
+      "status": "exact",
+      "count": 30,
+      "score": 1,
+      "greedy": 11,
+      "balanced": 8
+    },
+    {
+      "status": "exact",
+      "count": 119,
+      "score": 11,
+      "greedy": 63,
+      "balanced": 69
+    },
+    {
+      "status": "exact",
+      "count": 3,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 26,
+      "score": 1,
+      "greedy": 2,
+      "balanced": 3
+    },
+    {
+      "status": "exact",
+      "count": 44,
+      "score": 1,
+      "greedy": 10,
+      "balanced": 11
+    },
+    {
+      "status": "exact",
+      "count": 39,
+      "score": 1,
+      "greedy": 6,
+      "balanced": 9
+    },
+    {
+      "status": "exact",
+      "count": 5,
+      "score": 1,
+      "greedy": 1,
+      "balanced": 1
+    },
+    {
+      "status": "exact",
+      "count": 11,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 5,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 22,
+      "score": 0,
+      "greedy": 2,
+      "balanced": 1
+    },
+    {
+      "status": "exact",
+      "count": 39,
+      "score": 3,
+      "greedy": 27,
+      "balanced": 19
+    },
+    {
+      "status": "exact",
+      "count": 67,
+      "score": 4,
+      "greedy": 30,
+      "balanced": 34
+    },
+    {
+      "status": "exact",
+      "count": 35,
+      "score": 0,
+      "greedy": 12,
+      "balanced": 9
+    },
+    {
+      "status": "exact",
+      "count": 104,
+      "score": 5,
+      "greedy": 44,
+      "balanced": 35
+    },
+    {
+      "status": "exact",
+      "count": 19,
+      "score": 0,
+      "greedy": 2,
+      "balanced": 2
+    },
+    {
+      "status": "exact",
+      "count": 38,
+      "score": 2,
+      "greedy": 18,
+      "balanced": 10
+    },
+    {
+      "status": "exact",
+      "count": 85,
+      "score": 9,
+      "greedy": 44,
+      "balanced": 42
+    },
+    {
+      "status": "exact",
+      "count": 45,
+      "score": 1,
+      "greedy": 9,
+      "balanced": 12
+    },
+    {
+      "status": "exact",
+      "count": 3,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 35,
+      "score": 0,
+      "greedy": 9,
+      "balanced": 6
+    },
+    {
+      "status": "exact",
+      "count": 37,
+      "score": 3,
+      "greedy": 11,
+      "balanced": 8
+    },
+    {
+      "status": "exact",
+      "count": 33,
+      "score": 2,
+      "greedy": 3,
+      "balanced": 4
+    },
+    {
+      "status": "exact",
+      "count": 8,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 22,
+      "score": 0,
+      "greedy": 6,
+      "balanced": 4
+    },
+    {
+      "status": "exact",
+      "count": 7,
+      "score": 1,
+      "greedy": 1,
+      "balanced": 1
+    },
+    {
+      "status": "exact",
+      "count": 8,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 39,
+      "score": 0,
+      "greedy": 7,
+      "balanced": 7
+    },
+    {
+      "status": "exact",
+      "count": 36,
+      "score": 0,
+      "greedy": 16,
+      "balanced": 8
+    },
+    {
+      "status": "exact",
+      "count": 125,
+      "score": 36,
+      "greedy": 94,
+      "balanced": 92
+    },
+    {
+      "status": "exact",
+      "count": 73,
+      "score": 10,
+      "greedy": 28,
+      "balanced": 39
+    },
+    {
+      "status": "exact",
+      "count": 18,
+      "score": 0,
+      "greedy": 3,
+      "balanced": 5
+    },
+    {
+      "status": "exact",
+      "count": 53,
+      "score": 7,
+      "greedy": 31,
+      "balanced": 28
+    },
+    {
+      "status": "exact",
+      "count": 31,
+      "score": 0,
+      "greedy": 1,
+      "balanced": 7
+    },
+    {
+      "status": "exact",
+      "count": 67,
+      "score": 0,
+      "greedy": 12,
+      "balanced": 11
+    },
+    {
+      "status": "exact",
+      "count": 25,
+      "score": 1,
+      "greedy": 2,
+      "balanced": 3
+    },
+    {
+      "status": "exact",
+      "count": 41,
+      "score": 1,
+      "greedy": 10,
+      "balanced": 9
+    },
+    {
+      "status": "exact",
+      "count": 31,
+      "score": 4,
+      "greedy": 12,
+      "balanced": 10
+    },
+    {
+      "status": "exact",
+      "count": 49,
+      "score": 1,
+      "greedy": 18,
+      "balanced": 16
+    },
+    {
+      "status": "exact",
+      "count": 5,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 2,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 18,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 12,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 26,
+      "score": 2,
+      "greedy": 16,
+      "balanced": 7
+    },
+    {
+      "status": "exact",
+      "count": 107,
+      "score": 22,
+      "greedy": 81,
+      "balanced": 75
+    },
+    {
+      "status": "exact",
+      "count": 67,
+      "score": 3,
+      "greedy": 11,
+      "balanced": 16
+    },
+    {
+      "status": "exact",
+      "count": 74,
+      "score": 3,
+      "greedy": 20,
+      "balanced": 31
+    },
+    {
+      "status": "exact",
+      "count": 15,
+      "score": 0,
+      "greedy": 6,
+      "balanced": 3
+    },
+    {
+      "status": "exact",
+      "count": 16,
+      "score": 0,
+      "greedy": 2,
+      "balanced": 4
+    },
+    {
+      "status": "exact",
+      "count": 67,
+      "score": 3,
+      "greedy": 22,
+      "balanced": 24
+    },
+    {
+      "status": "exact",
+      "count": 20,
+      "score": 0,
+      "greedy": 1,
+      "balanced": 2
+    },
+    {
+      "status": "exact",
+      "count": 17,
+      "score": 2,
+      "greedy": 2,
+      "balanced": 2
+    },
+    {
+      "status": "exact",
+      "count": 3,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 10,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 82,
+      "score": 3,
+      "greedy": 22,
+      "balanced": 18
+    },
+    {
+      "status": "exact",
+      "count": 7,
+      "score": 2,
+      "greedy": 2,
+      "balanced": 2
+    },
+    {
+      "status": "exact",
+      "count": 7,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 4,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 8,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 46,
+      "score": 1,
+      "greedy": 20,
+      "balanced": 18
+    },
+    {
+      "status": "exact",
+      "count": 55,
+      "score": 2,
+      "greedy": 17,
+      "balanced": 20
+    },
+    {
+      "status": "exact",
+      "count": 66,
+      "score": 1,
+      "greedy": 31,
+      "balanced": 29
+    },
+    {
+      "status": "exact",
+      "count": 112,
+      "score": 7,
+      "greedy": 40,
+      "balanced": 43
+    },
+    {
+      "status": "exact",
+      "count": 15,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 2
+    },
+    {
+      "status": "exact",
+      "count": 23,
+      "score": 0,
+      "greedy": 8,
+      "balanced": 1
+    },
+    {
+      "status": "exact",
+      "count": 38,
+      "score": 1,
+      "greedy": 10,
+      "balanced": 9
+    },
+    {
+      "status": "exact",
+      "count": 39,
+      "score": 0,
+      "greedy": 7,
+      "balanced": 5
+    },
+    {
+      "status": "exact",
+      "count": 33,
+      "score": 1,
+      "greedy": 11,
+      "balanced": 14
+    },
+    {
+      "status": "exact",
+      "count": 12,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 15,
+      "score": 1,
+      "greedy": 3,
+      "balanced": 3
+    },
+    {
+      "status": "exact",
+      "count": 40,
+      "score": 1,
+      "greedy": 5,
+      "balanced": 5
+    },
+    {
+      "status": "exact",
+      "count": 3,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 4,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 3,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 6,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 42,
+      "score": 6,
+      "greedy": 28,
+      "balanced": 24
+    },
+    {
+      "status": "exact",
+      "count": 65,
+      "score": 3,
+      "greedy": 41,
+      "balanced": 35
+    },
+    {
+      "status": "exact",
+      "count": 56,
+      "score": 0,
+      "greedy": 13,
+      "balanced": 12
+    },
+    {
+      "status": "exact",
+      "count": 96,
+      "score": 3,
+      "greedy": 45,
+      "balanced": 47
+    },
+    {
+      "status": "exact",
+      "count": 23,
+      "score": 1,
+      "greedy": 8,
+      "balanced": 10
+    },
+    {
+      "status": "exact",
+      "count": 26,
+      "score": 0,
+      "greedy": 6,
+      "balanced": 8
+    },
+    {
+      "status": "exact",
+      "count": 36,
+      "score": 1,
+      "greedy": 9,
+      "balanced": 11
+    },
+    {
+      "status": "exact",
+      "count": 32,
+      "score": 1,
+      "greedy": 3,
+      "balanced": 7
+    },
+    {
+      "status": "exact",
+      "count": 1,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 4,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 1
+    },
+    {
+      "status": "exact",
+      "count": 8,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 14,
+      "score": 0,
+      "greedy": 1,
+      "balanced": 2
+    },
+    {
+      "status": "exact",
+      "count": 1,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 15,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 6,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 14,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 40,
+      "score": 5,
+      "greedy": 19,
+      "balanced": 24
+    },
+    {
+      "status": "exact",
+      "count": 60,
+      "score": 4,
+      "greedy": 33,
+      "balanced": 26
+    },
+    {
+      "status": "exact",
+      "count": 138,
+      "score": 40,
+      "greedy": 97,
+      "balanced": 92
+    },
+    {
+      "status": "exact",
+      "count": 88,
+      "score": 2,
+      "greedy": 28,
+      "balanced": 38
+    },
+    {
+      "status": "exact",
+      "count": 27,
+      "score": 1,
+      "greedy": 2,
+      "balanced": 3
+    },
+    {
+      "status": "exact",
+      "count": 19,
+      "score": 0,
+      "greedy": 4,
+      "balanced": 2
+    },
+    {
+      "status": "exact",
+      "count": 22,
+      "score": 1,
+      "greedy": 1,
+      "balanced": 4
+    },
+    {
+      "status": "exact",
+      "count": 98,
+      "score": 8,
+      "greedy": 50,
+      "balanced": 52
+    },
+    {
+      "status": "exact",
+      "count": 3,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 10,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 12,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 19,
+      "score": 0,
+      "greedy": 3,
+      "balanced": 1
+    },
+    {
+      "status": "exact",
+      "count": 2,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 8,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 19,
+      "score": 0,
+      "greedy": 1,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 20,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 25,
+      "score": 1,
+      "greedy": 11,
+      "balanced": 14
+    },
+    {
+      "status": "exact",
+      "count": 35,
+      "score": 0,
+      "greedy": 16,
+      "balanced": 11
+    },
+    {
+      "status": "exact",
+      "count": 45,
+      "score": 0,
+      "greedy": 16,
+      "balanced": 6
+    },
+    {
+      "status": "exact",
+      "count": 166,
+      "score": 22,
+      "greedy": 94,
+      "balanced": 100
+    },
+    {
+      "status": "exact",
+      "count": 13,
+      "score": 0,
+      "greedy": 1,
+      "balanced": 1
+    },
+    {
+      "status": "exact",
+      "count": 68,
+      "score": 4,
+      "greedy": 34,
+      "balanced": 38
+    },
+    {
+      "status": "exact",
+      "count": 43,
+      "score": 2,
+      "greedy": 10,
+      "balanced": 4
+    },
+    {
+      "status": "exact",
+      "count": 46,
+      "score": 0,
+      "greedy": 11,
+      "balanced": 9
+    },
+    {
+      "status": "exact",
+      "count": 17,
+      "score": 1,
+      "greedy": 7,
+      "balanced": 8
+    },
+    {
+      "status": "exact",
+      "count": 13,
+      "score": 0,
+      "greedy": 5,
+      "balanced": 5
+    },
+    {
+      "status": "exact",
+      "count": 14,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 2
+    },
+    {
+      "status": "exact",
+      "count": 38,
+      "score": 0,
+      "greedy": 6,
+      "balanced": 3
+    },
+    {
+      "status": "exact",
+      "count": 5,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 8,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 11,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 20,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 22,
+      "score": 0,
+      "greedy": 7,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 33,
+      "score": 0,
+      "greedy": 13,
+      "balanced": 12
+    },
+    {
+      "status": "exact",
+      "count": 77,
+      "score": 6,
+      "greedy": 24,
+      "balanced": 28
+    },
+    {
+      "status": "exact",
+      "count": 88,
+      "score": 1,
+      "greedy": 45,
+      "balanced": 42
+    },
+    {
+      "status": "exact",
+      "count": 18,
+      "score": 1,
+      "greedy": 9,
+      "balanced": 5
+    },
+    {
+      "status": "exact",
+      "count": 45,
+      "score": 8,
+      "greedy": 30,
+      "balanced": 36
+    },
+    {
+      "status": "exact",
+      "count": 33,
+      "score": 0,
+      "greedy": 8,
+      "balanced": 4
+    },
+    {
+      "status": "exact",
+      "count": 117,
+      "score": 14,
+      "greedy": 65,
+      "balanced": 60
+    },
+    {
+      "status": "exact",
+      "count": 10,
+      "score": 0,
+      "greedy": 1,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 18,
+      "score": 0,
+      "greedy": 5,
+      "balanced": 6
+    },
+    {
+      "status": "exact",
+      "count": 29,
+      "score": 0,
+      "greedy": 8,
+      "balanced": 4
+    },
+    {
+      "status": "exact",
+      "count": 19,
+      "score": 0,
+      "greedy": 2,
+      "balanced": 2
+    },
+    {
+      "status": "exact",
+      "count": 4,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 9,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 3,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    },
+    {
+      "status": "exact",
+      "count": 22,
+      "score": 0,
+      "greedy": 0,
+      "balanced": 0
+    }
+  ]
+}

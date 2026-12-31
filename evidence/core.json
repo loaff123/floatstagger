@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "en": "Winter stars",
+      "count": 42,
+      "scores": [
+        0,
+        34,
+        27
+      ],
+      "ties": "4589507193311232"
+    },
+    {
+      "en": "Four-star cuff",
+      "count": 82,
+      "scores": [
+        0,
+        66,
+        59
+      ],
+      "ties": "113905007226937334950822674432"
+    },
+    {
+      "en": "Across the marker",
+      "count": 1,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "ties": "2"
+    },
+    {
+      "en": "Pinned stripes",
+      "count": 32,
+      "scores": [
+        0,
+        50,
+        54
+      ],
+      "ties": "3303300"
+    },
+    {
+      "en": "Blocked join",
+      "witness": [
+        7,
+        11
+      ]
+    }
+  ],
+  "invalid": 31,
+  "fullReplayBytes": 2755757,
+  "corruption": "Report differs from replay"
+}
