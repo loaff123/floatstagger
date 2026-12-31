@@ -1,5 +1,7 @@
 # FloatStagger
 
+[Open FloatStagger · 在线体验](https://loaff123.github.io/floatstagger/)
+
 Four stitches in yarn A at the end of one round and four more at the start of the next leave an eight-stitch float in yarn B. Checking the rounds separately misses it.
 
 FloatStagger plans where to catch the unused yarn on a **two-colour circular chart**. It finds the fewest catches that respect your float limit, pins and blocks. Then it tries to keep catches apart on successive turns. On the included 72-stitch cuff, all three methods use 82 catches. The alignment score falls from 66 for late catches and 59 for even spacing to 0. This measures geometry only. Swatch to check tension and show-through.
